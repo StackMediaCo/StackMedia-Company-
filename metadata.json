@@ -1,0 +1,6 @@
+{
+  "name": "Stack Media Hero",
+  "description": "A pixel-perfect, custom-designed interactive marketing hero section for Stack Media, styled with premium floating capsules, zero-padding edge-to-edge layouts, and Google Outfit typography.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

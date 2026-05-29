@@ -1,0 +1,57 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Outfit", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Outfit", sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+  
+  --animate-infinite-scroll: infinite-scroll 25s linear infinite;
+}
+
+@keyframes infinite-scroll {
+  from { transform: translateX(0); }
+  to { transform: translateX(-50%); }
+}
+
+body {
+  background-color: #fafafa;
+  color: #1a1a1a;
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+#karbol-hero-section {
+  flex: none;
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  top: 0;
+  left: 0;
+  box-sizing: border-box;
+  -webkit-font-smoothing: inherit;
+  --framer-aspect-ratio-supported: auto;
+  --framer-will-change-filter-override: none;
+  --framer-will-change-override: none;
+  --token-408bc22c-1d85-470a-8562-d168b10365fc: #f1f1f1;
+  --token-232642f5-d1a8-4f94-a271-4b2c26ae80cb: #1f1f1f;
+  --token-54bd07b9-c318-402f-b302-46549ae138e9: #f3350c;
+  --token-a54a8d58-fa47-4449-ad06-f6534de35a9e: #fff;
+  --token-c8e62b28-c097-4553-aae2-b1dbbce16d30: #ffffff1a;
+  --token-8138286f-2fe9-40d5-8a9f-6f82cfaf54ad: #fff3;
+  --token-7e75400e-89f2-4641-b722-732b6971e3a6: #0003;
+  --token-2b8fd534-7662-4a09-a9bf-5c505dc919d7: #00000080;
+  --token-0cbfc5f4-e260-4005-8f64-a1ec8b7e0327: #5a5a5a;
+  --token-e79fbc35-9165-473d-9aa0-bf9b1e163589: #fff0;
+  --token-1cb5201f-d5e2-425c-b5b0-fc10d20a3ae3: #000;
+  --token-e6738cb5-ad5d-4cfe-87ef-0da00b1ec00a: #000c;
+  font-family: sans-serif;
+  font-size: 12px;
+  --one-if-corner-shape-supported: 1;
+}
+
+.hero-section {
+  height: 100vh;  /* Fallback for older browsers */
+  height: 100svh; /* Prevents mobile browser bar clipping */
+  width: 100%;    /* Covers full width */
+}
